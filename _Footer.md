@@ -1,4 +1,4 @@
 
 ***
-                  **_Project: BattleCraft © 2017 CoasterFreak | Zapwerk.de_**
+**_                  Project: BattleCraft © 2017 CoasterFreak | Zapwerk.de_**
 ***
